@@ -1,0 +1,1 @@
+<?php require __DIR__.'/src/Core.php';use AppInitDev\Core; if(Core::interpolate(0,2,10,22,5)!==12.0||Core::dot([1,2],[3,4])!==11.0||Core::contrast('#FFFFFF','#000000')!==21.0||strlen(Core::sha256('abc'))!==64||Core::jsonMin('{"a": 1}')!=='{"a":1}'||Core::percentChange(10,15)!==50.0)exit(1);
